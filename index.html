@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Personal Website</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .content {
+            background: white;
+            padding: 50px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 1000px; 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        #about { 
+            background: #ffffff; 
+        }
+
+        #hobbies { 
+            background: #ecf0f1; 
+        }
+
+        #websites { 
+            background: #ffffff; 
+        }
+
+        #contact { 
+            background: #ecf0f1; 
+        }
+
+        img {
+            width: 180px;
+            border-radius: 50%;
+            margin: 20px 0;
+        }
+
+        ul, ol {
+            text-align: left;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 15px 0;
+            font-size: 20px;
+        }
+
+        .icon {
+            margin-right: 12px;
+            font-size: 20px;
+        }
+
+        #websites a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Zyrell Grace De Guia</h1>
+        <h3>BS Information Technology with Specialization in Mobile and Web Applications</h3>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#hobbies">My Hobbies</a></li>
+            <li><a href="#websites">Favorite Websites</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <div class="content">
+            <h2>About Me</h2>
+            <img src="images/deguia1x1.png">
+            <p>
+                Hi! I am Zyrell Grace De Guia, a second-year BSIT student at National University - Manila. I enjoy learning web development and
+                I am also interested in building useful and user-friendly applications.
+            </p>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <div class="content">
+            <h2>My Hobbies</h2>
+            <ul>
+                <li><i class="fas fa-film icon"></i> Watching movies</li>
+                <li><i class="fas fa-mobile-alt icon"></i> Scrolling through social media</li>
+                <li><i class="fas fa-headphones icon"></i> Listening to music</li>
+                <li><i class="fas fa-laptop-code icon"></i> Learning new technologies</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="websites">
+        <div class="content">
+            <h2>Favorite Websites</h2>
+            <ol>
+                <li>
+                    <a href="https://www.youtube.com">
+                        <i class="fab fa-youtube icon"></i>YouTube
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com">
+                        <i class="fab fa-facebook icon"></i>Facebook
+                    </a>
+                </li>
+                <li>
+                    <a href="https://x.com">
+                        <i class="fab fa-x-twitter icon"></i>Twitter (X)
+                    </a>
+                </li>
+                <li>
+                    <a href="https://myflixerz.to/">
+                        <i class="fas fa-video icon"></i>MyFlixer
+                    </a>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="content">
+            <h2>Contact Me</h2>
+            <p><i class="fas fa-envelope icon"></i>zyrellgracedeguia0814@gmail.com</p>
+            <p><i class="fas fa-phone icon"></i>09499660572</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 National University - Manila. Web Systems and Technologies. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
